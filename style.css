@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url('./bg.jpg');
+      /* background-size: cover; */
+    font-family: 'papyrus', sans-serif;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    min-height: 100vh;
+
+}
+
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{text-transform: uppercase;
+letter-spacing: 2px;
+margin: 30px;
+}
+.menu {display:flex;
+     gap: 30px;
+    letter-spacing: 1px;
+}
+.menu a:hover{
+    color: rgb(163, 194, 214);
+}
+.menu a:hover{
+    transition: 1s;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+    padding: 0 0%;
+    color: white;
+}
+
+.content {
+    width: 45%;
+}
+.info img {width: 30%;
+object-fit: contain;
+}
+.content h1 {font-size: 300%;
+text-transform: uppercase;
+letter-spacing: 8px;}
+
+.content p {
+    color: lightgrey;
+    margin-bottom: 30px;
+}
+.specs {
+    display: flex;
+    gap: 30px;
+font-size: 30px;
+}
+.specs h4 {color: azure;
+}
+.spec {
+    padding: 10px;
+    background-color:transparent;
+    border-radius: 10%;
+}
+
